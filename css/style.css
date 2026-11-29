@@ -7065,3 +7065,449 @@ footer {
     opacity: .06;
     mix-blend-mode: overlay
 }
+
+/* ===== tema claro (modelo original): branco, marrom e tons da identidade ===== */
+:root {
+    --br: #985327;
+    --az: #13287E;
+    --vt: #861300;
+    --mm: #8B8000;
+    --off: #F6F6F6;
+    --sand: #F4ECE2
+}
+
+body {
+    background: #fff;
+    color: #111
+}
+
+.aurora {
+    display: none
+}
+
+#desafios,
+#servicos,
+#processo,
+#inst {
+    background: #fff !important
+}
+
+#solucao,
+#historia,
+#faq {
+    background: #F6F6F6 !important
+}
+
+#entregas {
+    background: var(--sand) !important
+}
+
+#evidencias {
+    background: linear-gradient(160deg, #2A1D1A, #3b241c 70%, #2A1D1A) !important
+}
+
+#contato {
+    background: radial-gradient(70% 60% at 85% 0%, #98532733, transparent 70%), var(--bd) !important
+}
+
+#evidencias::before,
+#evidencias::after,
+#contato::after {
+    display: block
+}
+
+.card,
+#servicos .of,
+#processo .st,
+.ig>div {
+    background: #F6F6F6 !important;
+    border: 0 !important;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    color: #111
+}
+
+.pil:nth-child(3),
+.faq {
+    background: #fff !important;
+    border: 0 !important;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    color: #111
+}
+
+.card:hover,
+#servicos .of:hover,
+#processo .st:hover,
+.ig>div:hover {
+    background: #F6F6F6 !important
+}
+
+.pil:nth-child(3):hover {
+    background: #fff !important
+}
+
+.card.hit {
+    background: #fff !important;
+    box-shadow: 0 0 0 2px var(--br)
+}
+
+.pil:nth-child(3) svg.i {
+    background: color-mix(in srgb, var(--mm) 14%, transparent);
+    color: var(--mm)
+}
+
+.pil:nth-child(1) {
+    background: linear-gradient(155deg, #985327, #861300 160%)
+}
+
+.q {
+    border-bottom-color: #0002
+}
+
+.diff {
+    border-top-color: var(--bg)
+}
+
+.card::after,
+.of::after,
+.pil::after {
+    display: none !important
+}
+
+.ex-tab .n {
+    color: #2A1D1A33
+}
+
+.ex-tab:hover {
+    background: #ffffff80
+}
+
+.ex-tab.on {
+    background: #fff;
+    box-shadow: 0 20px 50px #2A1D1A18;
+    border-color: transparent
+}
+
+.ex-tab.on .n {
+    color: var(--br)
+}
+
+footer {
+    background: #111;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none
+}
+
+.fw {
+    background: #985327
+}
+
+.btn.p {
+    background: linear-gradient(135deg, #b8662f, #985327 60%, #7d4220)
+}
+
+.btn.p:hover {
+    background: linear-gradient(135deg, #c4713a, #985327);
+    box-shadow: inset 0 1px 0 #ffffff44, 0 18px 36px -10px #985327dd
+}
+
+.bar:nth-child(1) .f {
+    background: linear-gradient(90deg, #985327, #c8743a)
+}
+
+@media(max-width:900px) {
+    .ex-dots button {
+        background: #2A1D1A33
+    }
+
+    .ex-dots button.on {
+        background: var(--bd)
+    }
+
+    .ex-hint {
+        color: #2A1D1A99
+    }
+
+    .ex-stage .tag {
+        background: #2A1D1A12;
+        color: var(--bd);
+        backdrop-filter: none
+    }
+}
+
+/* ===== hero: pescador em canoa, floresta e rio ===== */
+#hero {
+    display: flex;
+    align-items: center;
+    grid-template-columns: none;
+    min-height: 100svh;
+    padding: 7.5rem 0 7rem;
+    position: relative;
+    overflow: hidden;
+    background: #13287E;
+    color: #fff
+}
+
+.hscene {
+    position: absolute;
+    inset: 0;
+    z-index: 0
+}
+
+.hs-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%
+}
+
+#hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(90deg, #0c1646d9 0%, #0c164666 42%, transparent 68%);
+    pointer-events: none
+}
+
+.hero-in {
+    position: relative;
+    z-index: 2
+}
+
+.hero-copy {
+    max-width: 640px
+}
+
+#hero h1 {
+    font-size: clamp(2.6rem, 5.2vw, 5rem);
+    line-height: .98;
+    text-align: left
+}
+
+#hero .lead {
+    margin: 1.5rem 0 2rem;
+    max-width: 48ch;
+    font-size: 1.1rem;
+    color: #fff;
+    opacity: .92;
+    text-align: left
+}
+
+#hero .ctas {
+    justify-content: flex-start
+}
+
+.hwave {
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: clamp(36px, 6vw, 80px);
+    z-index: 3
+}
+
+.hs-svg .sc-bird {
+    animation-name: hbFly
+}
+
+@keyframes hbFly {
+    from {
+        transform: translateX(-80px)
+    }
+
+    to {
+        transform: translateX(1700px)
+    }
+}
+
+.hc-cloud {
+    animation: hcCloud 120s ease-in-out infinite alternate
+}
+
+@keyframes hcCloud {
+    to {
+        transform: translateX(90px)
+    }
+}
+
+.hc-rays {
+    animation: hcRays 8s ease-in-out infinite alternate
+}
+
+@keyframes hcRays {
+    from {
+        opacity: .04
+    }
+
+    to {
+        opacity: .12
+    }
+}
+
+.hc-mist {
+    animation: hcMist 26s ease-in-out infinite alternate
+}
+
+@keyframes hcMist {
+    to {
+        transform: translateX(70px)
+    }
+}
+
+.hc-ff {
+    animation: hcFf 7s ease-in-out infinite
+}
+
+@keyframes hcFf {
+
+    0%,
+    100% {
+        opacity: .1;
+        transform: translate(0, 0)
+    }
+
+    50% {
+        opacity: 1;
+        transform: translate(10px, -18px)
+    }
+}
+
+@media(max-width:760px) {
+    #hero {
+        min-height: max(100svh, 820px);
+        align-items: flex-start;
+        padding: 6.5rem 0 5rem
+    }
+
+    .hs-svg {
+        inset: auto;
+        left: 50%;
+        top: 0;
+        height: 100%;
+        width: auto;
+        aspect-ratio: 16/9;
+        transform: translateX(-62.5%)
+    }
+
+    #hero::after {
+        background: linear-gradient(180deg, #0c1646dd 0%, #0c164688 45%, transparent 70%)
+    }
+
+    #hero h1 {
+        font-size: clamp(2.5rem, 11.5vw, 3.4rem)
+    }
+}
+
+/* correções da hero: texto acima da sombra e cena ocupando toda a largura */
+#hero .hero-in {
+    position: relative;
+    z-index: 3
+}
+
+#hero::after {
+    z-index: 1
+}
+
+.hwave {
+    z-index: 4
+}
+
+@media(max-width:760px) {
+    .hs-svg {
+        inset: 0;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        aspect-ratio: auto;
+        transform: none
+    }
+}
+
+/* Libras sob demanda */
+div[vw] [vw-access-button] {
+    display: none !important
+}
+
+.lib-btn {
+    position: fixed;
+    left: 1.2rem;
+    bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+    z-index: 110;
+    height: 48px;
+    padding: 0 1.1rem 0 .9rem;
+    border-radius: 999px;
+    border: 2px solid #fff;
+    background: #8B8000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font: 600 .88rem var(--b);
+    cursor: pointer;
+    box-shadow: 0 10px 26px #0005;
+    transition: transform .3s, background .3s
+}
+
+.lib-btn:hover {
+    transform: translateY(-2px);
+    background: #6b6200
+}
+
+.lib-btn svg {
+    width: 22px;
+    height: 22px
+}
+
+.lib-btn.loading,
+.ac-opt.loading {
+    cursor: progress;
+    opacity: .8
+}
+
+.lib-btn.loading svg {
+    animation: libp 1s ease-in-out infinite
+}
+
+@keyframes libp {
+    50% {
+        transform: scale(1.2) rotate(-8deg)
+    }
+}
+
+.lib-btn:focus-visible {
+    outline: 3px solid #ffbf00;
+    outline-offset: 2px
+}
+
+.ac-opt.wide {
+    grid-column: 1/-1
+}
+
+.ac-panel {
+    bottom: calc(8.6rem + env(safe-area-inset-bottom, 0px))
+}
+
+html.a11y-hc .lib-btn {
+    background-color: #ffeb3b !important;
+    color: #000 !important;
+    border-color: #fff !important
+}
+
+html.a11y-hc .lib-btn * {
+    color: #000 !important
+}
+
+@media(max-width:760px) {
+    .lib-btn {
+        left: .9rem;
+        height: 44px;
+        font-size: .82rem
+    }
+
+    .ac-btn {
+        left: .9rem
+    }
+}

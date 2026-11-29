@@ -117,47 +117,356 @@
     <main id="main" tabindex="-1">
         <!-- 01 HEADLINE -->
         <section id="hero" aria-labelledby="t1">
-            <div class="hbg2" aria-hidden="true"><i></i><i></i><i></i><i></i>
-                <div class="hlines"></div><svg class="hcanoe" viewBox="-90 -90 190 120">
-                    <g class="sc-canoe">
-                        <path d="M-74 -6Q-72 16 -32 20L34 20Q74 16 78 -6Q2 8 -74 -6Z" fill="#1a1210" />
-                        <path d="M-74 -6Q2 8 78 -6" stroke="#985327" stroke-width="2.5" fill="none" />
-                        <g class="sc-fisher">
-                            <path d="M-20 -4L-15 -30Q-8 -40 0 -30L6 -4Z" fill="#1a1210" />
-                            <circle cx="-8" cy="-40" r="7.5" fill="#1a1210" />
-                            <path d="M-22 -45Q-8 -50 6 -45Q-8 -41 -22 -45Z" fill="#1a1210" />
-                            <path d="M-17 -45Q-8 -64 1 -45Z" fill="#1a1210" />
-                            <path d="M-2 -28L12 -18L14 -4" stroke="#1a1210" stroke-width="4" fill="none"
+            <div class="hscene" aria-hidden="true"><svg class="scene hs-svg" viewBox="0 0 1600 900"
+                    preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="hSky" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#13287E" />
+                            <stop offset=".3" stop-color="#3a2a70" />
+                            <stop offset=".52" stop-color="#861300" />
+                            <stop offset=".64" stop-color="#d48a58" />
+                        </linearGradient>
+                        <linearGradient id="hWater" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#d48a58" />
+                            <stop offset=".2" stop-color="#8a4a4a" />
+                            <stop offset=".55" stop-color="#13287E" />
+                            <stop offset="1" stop-color="#2A1D1A" />
+                        </linearGradient>
+                        <radialGradient id="hSun">
+                            <stop offset="0" stop-color="#F6F6F6" />
+                            <stop offset=".35" stop-color="#f3d9a4" />
+                            <stop offset="1" stop-color="#d48a58" stop-opacity="0" />
+                        </radialGradient>
+                        <linearGradient id="hMist" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#F6F6F6" stop-opacity="0" />
+                            <stop offset=".5" stop-color="#F6F6F6" stop-opacity=".2" />
+                            <stop offset="1" stop-color="#F6F6F6" stop-opacity="0" />
+                        </linearGradient>
+                        <clipPath id="hRiver">
+                            <rect x="0" y="560" width="1600" height="340" />
+                        </clipPath>
+                    </defs>
+                    <rect width="1600" height="900" fill="url(#hSky)" />
+                    <g class="sc-stars">
+                        <circle cx="966" cy="251" r="1.7" fill="#F6F6F6" style="animation-delay:2.6s" />
+                        <circle cx="993" cy="145" r="1.7" fill="#F6F6F6" style="animation-delay:2.6s" />
+                        <circle cx="428" cy="77" r="1.7" fill="#F6F6F6" style="animation-delay:1.4s" />
+                        <circle cx="1297" cy="233" r="1" fill="#F6F6F6" style="animation-delay:0.3s" />
+                        <circle cx="661" cy="66" r="1" fill="#F6F6F6" style="animation-delay:1.6s" />
+                        <circle cx="1460" cy="192" r="1" fill="#F6F6F6" style="animation-delay:1.8s" />
+                        <circle cx="851" cy="145" r="1.7" fill="#F6F6F6" style="animation-delay:2.2s" />
+                        <circle cx="1371" cy="70" r="1.7" fill="#F6F6F6" style="animation-delay:0.0s" />
+                        <circle cx="1122" cy="46" r="1" fill="#F6F6F6" style="animation-delay:0.1s" />
+                        <circle cx="535" cy="183" r="1" fill="#F6F6F6" style="animation-delay:2.3s" />
+                        <circle cx="708" cy="142" r="1.7" fill="#F6F6F6" style="animation-delay:2.5s" />
+                        <circle cx="1103" cy="89" r="1.7" fill="#F6F6F6" style="animation-delay:0.9s" />
+                        <circle cx="49" cy="199" r="1" fill="#F6F6F6" style="animation-delay:1.4s" />
+                        <circle cx="609" cy="134" r="1.7" fill="#F6F6F6" style="animation-delay:3.0s" />
+                        <circle cx="210" cy="211" r="1.3" fill="#F6F6F6" style="animation-delay:0.9s" />
+                        <circle cx="510" cy="161" r="1.3" fill="#F6F6F6" style="animation-delay:0.1s" />
+                        <circle cx="1193" cy="226" r="1" fill="#F6F6F6" style="animation-delay:1.2s" />
+                        <circle cx="635" cy="128" r="1" fill="#F6F6F6" style="animation-delay:2.9s" />
+                        <circle cx="1442" cy="30" r="1" fill="#F6F6F6" style="animation-delay:0.6s" />
+                        <circle cx="147" cy="150" r="1.3" fill="#F6F6F6" style="animation-delay:2.9s" />
+                        <circle cx="853" cy="137" r="1" fill="#F6F6F6" style="animation-delay:1.7s" />
+                        <circle cx="446" cy="229" r="1.7" fill="#F6F6F6" style="animation-delay:0.8s" />
+                        <circle cx="218" cy="109" r="1.3" fill="#F6F6F6" style="animation-delay:0.0s" />
+                        <circle cx="879" cy="224" r="1" fill="#F6F6F6" style="animation-delay:0.4s" />
+                        <circle cx="1487" cy="55" r="1" fill="#F6F6F6" style="animation-delay:0.2s" />
+                        <circle cx="1037" cy="75" r="1.7" fill="#F6F6F6" style="animation-delay:1.7s" />
+                    </g>
+                    <g class="hc-cloud" style="animation-duration:110s;animation-delay:0s">
+                        <ellipse cx="300" cy="230" rx="190" ry="20" fill="#F6F6F6" opacity=".13" />
+                        <ellipse cx="380" cy="216" rx="120" ry="16" fill="#F6F6F6" opacity=".1" />
+                    </g>
+                    <g class="hc-cloud" style="animation-duration:140s;animation-delay:-40s">
+                        <ellipse cx="900" cy="170" rx="190" ry="20" fill="#F6F6F6" opacity=".13" />
+                        <ellipse cx="980" cy="156" rx="120" ry="16" fill="#F6F6F6" opacity=".1" />
+                    </g>
+                    <g class="hc-cloud" style="animation-duration:120s;animation-delay:-70s">
+                        <ellipse cx="1350" cy="300" rx="190" ry="20" fill="#F6F6F6" opacity=".13" />
+                        <ellipse cx="1430" cy="286" rx="120" ry="16" fill="#F6F6F6" opacity=".1" />
+                    </g>
+                    <circle class="sc-sun" cx="1120" cy="540" r="300" fill="url(#hSun)" />
+                    <circle cx="1120" cy="548" r="62" fill="#F6F6F6" opacity=".96" />
+                    <g class="hc-rays" opacity=".06">
+                        <path d="M1120 530L640 0L820 0Z" fill="#F6F6F6" />
+                        <path d="M1120 530L900 0L1040 0Z" fill="#F6F6F6" />
+                        <path d="M1120 530L1180 0L1400 0Z" fill="#F6F6F6" />
+                        <path d="M1120 530L1420 0L1600 0Z" fill="#F6F6F6" />
+                    </g>
+                    <path
+                        d="M-40 835 L-40 575 Q-13 528 14 548 Q41 500 68 567 Q95 512 122 561 Q149 505 176 550 Q203 530 230 574 Q257 496 284 561 Q311 500 338 575 Q365 514 392 552 Q419 524 446 545 Q473 493 500 574 Q527 533 554 558 Q581 492 608 563 Q635 525 662 562 Q689 533 716 568 Q743 515 770 559 Q797 524 824 568 Q851 525 878 561 Q905 521 932 574 Q959 496 986 557 Q1013 505 1040 569 Q1067 489 1094 548 Q1121 529 1148 565 Q1175 502 1202 553 Q1229 492 1256 562 Q1283 497 1310 554 Q1337 521 1364 556 Q1391 494 1418 548 Q1445 512 1472 556 Q1499 533 1526 567 Q1553 498 1580 562 Q1607 527 1634 558 Q1661 503 1688 554 L1640 835Z"
+                        fill="#6a3a56" opacity="0.95" />
+                    <path
+                        d="M-40 845 L-40 585 Q-10 485 20 548 Q50 536 80 582 Q110 492 140 557 Q170 501 200 573 Q230 505 260 562 Q290 506 320 579 Q350 515 380 570 Q410 498 440 547 Q470 486 500 564 Q530 514 560 575 Q590 537 620 584 Q650 513 680 573 Q710 518 740 550 Q770 510 800 563 Q830 526 860 584 Q890 521 920 580 Q950 510 980 546 Q1010 501 1040 578 Q1070 489 1100 554 Q1130 498 1160 550 Q1190 496 1220 554 Q1250 519 1280 547 Q1310 485 1340 579 Q1370 497 1400 557 Q1430 513 1460 564 Q1490 512 1520 549 Q1550 511 1580 553 Q1610 519 1640 551 L1640 845Z"
+                        fill="#4a2e36" opacity="1" />
+                    <g transform="translate(250 590) scale(1.05)" fill="#2e2900">
+                        <path d="M-34 0Q-12 -26 -9 -80L-8 -250L7 -250L9 -80Q14 -26 38 0Z" />
+                        <ellipse cx="0" cy="-268" rx="122" ry="44" />
+                        <ellipse cx="-74" cy="-246" rx="72" ry="34" />
+                        <ellipse cx="82" cy="-250" rx="80" ry="36" />
+                        <ellipse cx="-20" cy="-300" rx="70" ry="30" />
+                        <ellipse cx="46" cy="-292" rx="56" ry="26" />
+                    </g>
+                    <g transform="translate(620 590) scale(0.8)" fill="#3b3000">
+                        <path d="M-34 0Q-12 -26 -9 -80L-8 -250L7 -250L9 -80Q14 -26 38 0Z" />
+                        <ellipse cx="0" cy="-268" rx="122" ry="44" />
+                        <ellipse cx="-74" cy="-246" rx="72" ry="34" />
+                        <ellipse cx="82" cy="-250" rx="80" ry="36" />
+                        <ellipse cx="-20" cy="-300" rx="70" ry="30" />
+                        <ellipse cx="46" cy="-292" rx="56" ry="26" />
+                    </g>
+                    <g transform="translate(1360 590) scale(1.1)" fill="#2e2900">
+                        <path d="M-34 0Q-12 -26 -9 -80L-8 -250L7 -250L9 -80Q14 -26 38 0Z" />
+                        <ellipse cx="0" cy="-268" rx="122" ry="44" />
+                        <ellipse cx="-74" cy="-246" rx="72" ry="34" />
+                        <ellipse cx="82" cy="-250" rx="80" ry="36" />
+                        <ellipse cx="-20" cy="-300" rx="70" ry="30" />
+                        <ellipse cx="46" cy="-292" rx="56" ry="26" />
+                    </g>
+                    <g transform="translate(1530 590) scale(0.85)" fill="#3b3000">
+                        <path d="M-34 0Q-12 -26 -9 -80L-8 -250L7 -250L9 -80Q14 -26 38 0Z" />
+                        <ellipse cx="0" cy="-268" rx="122" ry="44" />
+                        <ellipse cx="-74" cy="-246" rx="72" ry="34" />
+                        <ellipse cx="82" cy="-250" rx="80" ry="36" />
+                        <ellipse cx="-20" cy="-300" rx="70" ry="30" />
+                        <ellipse cx="46" cy="-292" rx="56" ry="26" />
+                    </g>
+                    <path
+                        d="M-40 860 L-40 600 Q-18 552 4 584 Q26 546 48 583 Q70 536 92 598 Q114 561 136 576 Q158 551 180 593 Q202 520 224 586 Q246 527 268 586 Q290 535 312 596 Q334 535 356 575 Q378 540 400 579 Q422 534 444 598 Q466 530 488 583 Q510 549 532 599 Q554 526 576 586 Q598 532 620 575 Q642 532 664 573 Q686 545 708 577 Q730 543 752 573 Q774 525 796 597 Q818 556 840 594 Q862 521 884 587 Q906 536 928 591 Q950 540 972 589 Q994 547 1016 583 Q1038 537 1060 574 Q1082 533 1104 573 Q1126 526 1148 571 Q1170 534 1192 595 Q1214 526 1236 572 Q1258 524 1280 584 Q1302 532 1324 594 Q1346 527 1368 583 Q1390 550 1412 598 Q1434 526 1456 571 Q1478 558 1500 577 Q1522 545 1544 596 Q1566 549 1588 578 Q1610 525 1632 599 Q1654 536 1676 599 L1640 860Z"
+                        fill="#2e2900" opacity="1" />
+                    <path
+                        d="M-40 872 L-40 612 Q-21 573 -2 610 Q17 568 36 609 Q55 578 74 604 Q93 552 112 595 Q131 557 150 607 Q169 564 188 606 Q207 575 226 610 Q245 573 264 593 Q283 555 302 595 Q321 556 340 608 Q359 571 378 599 Q397 558 416 594 Q435 554 454 610 Q473 562 492 598 Q511 565 530 608 Q549 566 568 610 Q587 552 606 594 Q625 564 644 606 Q663 553 682 600 Q701 554 720 594 Q739 565 758 603 Q777 562 796 603 Q815 575 834 606 Q853 556 872 611 Q891 579 910 599 Q929 572 948 601 Q967 566 986 605 Q1005 550 1024 608 Q1043 568 1062 608 Q1081 561 1100 606 Q1119 569 1138 597 Q1157 570 1176 600 Q1195 553 1214 610 Q1233 578 1252 607 Q1271 557 1290 599 Q1309 573 1328 605 Q1347 575 1366 602 Q1385 579 1404 598 Q1423 553 1442 592 Q1461 558 1480 592 Q1499 579 1518 606 Q1537 551 1556 596 Q1575 568 1594 592 Q1613 561 1632 595 Q1651 571 1670 608 L1640 872Z"
+                        fill="#1f1a00" opacity="1" />
+                    <g transform="translate(0 250)">
+                        <g class="sc-bird" style="animation-duration:42s;animation-delay:0s">
+                            <path d="M0 0q9-10 18 0q9-10 18 0" stroke="#1a1210" stroke-width="2.4" fill="none"
                                 stroke-linecap="round" />
                         </g>
-                        <g transform="translate(10 -22)">
-                            <g class="sc-rod">
-                                <path d="M0 0L86 -60" stroke="#1a1210" stroke-width="2.5" stroke-linecap="round" />
-                                <path d="M86 -60Q91 -18 88 26" stroke="#F6F6F6" stroke-width="1" fill="none"
-                                    opacity=".85" />
-                                <g class="sc-bobber">
-                                    <circle cx="88" cy="26" r="4" fill="#F6F6F6" />
-                                    <path d="M84 25a4 4 0 018 0z" fill="#861300" />
+                    </g>
+                    <g transform="translate(0 300)">
+                        <g class="sc-bird" style="animation-duration:52s;animation-delay:-14s">
+                            <path d="M0 0q9-10 18 0q9-10 18 0" stroke="#1a1210" stroke-width="2.4" fill="none"
+                                stroke-linecap="round" />
+                        </g>
+                    </g>
+                    <g transform="translate(0 215)">
+                        <g class="sc-bird" style="animation-duration:60s;animation-delay:-30s">
+                            <path d="M0 0q9-10 18 0q9-10 18 0" stroke="#1a1210" stroke-width="2.4" fill="none"
+                                stroke-linecap="round" />
+                        </g>
+                    </g>
+                    <rect y="560" width="1600" height="340" fill="url(#hWater)" />
+                    <g clip-path="url(#hRiver)">
+                        <g class="sc-shim" stroke="#F6F6F6" stroke-width="2.4" opacity=".6">
+                            <path d="M990 588h260" />
+                            <path d="M1005 612h230" />
+                            <path d="M1020 636h200" />
+                            <path d="M1035 660h170" />
+                            <path d="M1050 684h140" />
+                            <path d="M1065 708h110" />
+                            <path d="M1080 732h80" />
+                            <path d="M1095 756h50" />
+                        </g>
+                        <g class="sc-waves">
+                            <path
+                                d="M-80 620 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"
+                                stroke="#F6F6F6" stroke-opacity="0.22" fill="none" stroke-width="1.6" />
+                            <path
+                                d="M-80 660 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"
+                                stroke="#F6F6F6" stroke-opacity="0.2" fill="none" stroke-width="1.6" />
+                            <path
+                                d="M-80 705 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"
+                                stroke="#F6F6F6" stroke-opacity="0.17" fill="none" stroke-width="1.6" />
+                            <path
+                                d="M-80 755 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"
+                                stroke="#F6F6F6" stroke-opacity="0.14" fill="none" stroke-width="1.6" />
+                            <path
+                                d="M-80 815 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"
+                                stroke="#F6F6F6" stroke-opacity="0.12" fill="none" stroke-width="1.6" />
+                            <path
+                                d="M-80 870 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"
+                                stroke="#F6F6F6" stroke-opacity="0.1" fill="none" stroke-width="1.6" />
+                        </g>
+                    </g>
+                    <rect class="hc-mist" x="-200" y="528" width="2000" height="70" fill="url(#hMist)" />
+                    <path d="M0 690C100 650 230 680 310 750C350 790 340 860 290 900L0 900Z" fill="#14100f" />
+                    <path d="M1600 700C1500 656 1380 690 1300 760C1260 800 1270 860 1320 900L1600 900Z"
+                        fill="#14100f" />
+                    <g transform="translate(70 730) scale(1.9)" fill="#14100f">
+                        <path d="M-34 0Q-12 -26 -9 -80L-8 -250L7 -250L9 -80Q14 -26 38 0Z" />
+                        <ellipse cx="0" cy="-268" rx="122" ry="44" />
+                        <ellipse cx="-74" cy="-246" rx="72" ry="34" />
+                        <ellipse cx="82" cy="-250" rx="80" ry="36" />
+                        <ellipse cx="-20" cy="-300" rx="70" ry="30" />
+                        <ellipse cx="46" cy="-292" rx="56" ry="26" />
+                    </g>
+                    <g transform="translate(1535 734) scale(2.0)" fill="#14100f">
+                        <path d="M-34 0Q-12 -26 -9 -80L-8 -250L7 -250L9 -80Q14 -26 38 0Z" />
+                        <ellipse cx="0" cy="-268" rx="122" ry="44" />
+                        <ellipse cx="-74" cy="-246" rx="72" ry="34" />
+                        <ellipse cx="82" cy="-250" rx="80" ry="36" />
+                        <ellipse cx="-20" cy="-300" rx="70" ry="30" />
+                        <ellipse cx="46" cy="-292" rx="56" ry="26" />
+                    </g>
+                    <g transform="translate(300 775) scale(1.7)">
+                        <g class="sc-palm" style="animation-delay:0s">
+                            <path d="M0 0Q-6 -60 4 -120" stroke="#1a1210" stroke-width="5" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q-24.2 -136.3 -54.3 -123.2" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q-17.2 -147.2 -39.8 -145.8" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q-6.3 -154.2 -17.2 -160.3" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q6.6 -155.9 9.4 -163.8" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q19.0 -152.0 35.0 -155.7" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q28.6 -143.2 54.8 -137.6" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q33.0 -133.8 63.9 -118.0" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <circle cx="-2" cy="-112" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="4" cy="-109" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="10" cy="-112" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="1" cy="-104" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="7" cy="-104" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="4" cy="-99" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="-4" cy="-103" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="12" cy="-103" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                        </g>
+                    </g>
+                    <g transform="translate(1330 780) scale(1.6)">
+                        <g class="sc-palm" style="animation-delay:-3s">
+                            <path d="M0 0Q-6 -60 4 -120" stroke="#1a1210" stroke-width="5" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q-24.2 -136.3 -54.3 -123.2" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q-17.2 -147.2 -39.8 -145.8" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q-6.3 -154.2 -17.2 -160.3" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q6.6 -155.9 9.4 -163.8" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q19.0 -152.0 35.0 -155.7" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q28.6 -143.2 54.8 -137.6" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q33.0 -133.8 63.9 -118.0" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <circle cx="-2" cy="-112" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="4" cy="-109" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="10" cy="-112" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="1" cy="-104" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="7" cy="-104" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="4" cy="-99" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="-4" cy="-103" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="12" cy="-103" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                        </g>
+                    </g>
+                    <g transform="translate(200 800) scale(1.3)">
+                        <g class="sc-palm" style="animation-delay:-2s">
+                            <path d="M0 0Q-6 -60 4 -120" stroke="#1a1210" stroke-width="5" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q-24.2 -136.3 -54.3 -123.2" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q-17.2 -147.2 -39.8 -145.8" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q-6.3 -154.2 -17.2 -160.3" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q6.6 -155.9 9.4 -163.8" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q19.0 -152.0 35.0 -155.7" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q28.6 -143.2 54.8 -137.6" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <path d="M4 -120Q33.0 -133.8 63.9 -118.0" stroke="#1a1210" stroke-width="3.4" fill="none"
+                                stroke-linecap="round" />
+                            <circle cx="-2" cy="-112" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="4" cy="-109" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="10" cy="-112" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="1" cy="-104" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="7" cy="-104" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="4" cy="-99" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="-4" cy="-103" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                            <circle cx="12" cy="-103" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
+                        </g>
+                    </g>
+                    <g transform="translate(1110 706) scale(1.4)">
+                        <g class="sc-fish">
+                            <path d="M0 0C8-9 22-9 30 0C22 9 8 9 0 0ZM30 0L40-7L38 0L40 7Z" fill="#F6F6F6" />
+                        </g>
+                    </g>
+                    <g transform="translate(880 704) scale(1.75)">
+                        <g class="sc-canoe">
+                            <path d="M-74 -6Q-72 16 -32 20L34 20Q74 16 78 -6Q2 8 -74 -6Z" fill="#1a1210" />
+                            <path d="M-74 -6Q2 8 78 -6" stroke="#985327" stroke-width="2.5" fill="none" />
+                            <g class="sc-fisher">
+                                <path d="M-20 -4L-15 -30Q-8 -40 0 -30L6 -4Z" fill="#1a1210" />
+                                <circle cx="-8" cy="-40" r="7.5" fill="#1a1210" />
+                                <path d="M-22 -45Q-8 -50 6 -45Q-8 -41 -22 -45Z" fill="#1a1210" />
+                                <path d="M-17 -45Q-8 -64 1 -45Z" fill="#1a1210" />
+                                <path d="M-2 -28L12 -18L14 -4" stroke="#1a1210" stroke-width="4" fill="none"
+                                    stroke-linecap="round" />
+                            </g>
+                            <g transform="translate(10 -22)">
+                                <g class="sc-rod">
+                                    <path d="M0 0L86 -60" stroke="#1a1210" stroke-width="2.5" stroke-linecap="round" />
+                                    <path d="M86 -60Q91 -18 88 26" stroke="#F6F6F6" stroke-width="1" fill="none"
+                                        opacity=".85" />
+                                    <g class="sc-bobber">
+                                        <circle cx="88" cy="26" r="4" fill="#F6F6F6" />
+                                        <path d="M84 25a4 4 0 018 0z" fill="#861300" />
+                                    </g>
                                 </g>
                             </g>
+                            <ellipse class="sc-rip" cx="98" cy="6" rx="5" ry="1.6" fill="none" stroke="#F6F6F6" />
+                            <ellipse class="sc-rip r2" cx="98" cy="6" rx="5" ry="1.6" fill="none" stroke="#F6F6F6" />
                         </g>
-                        <ellipse class="sc-rip" cx="98" cy="6" rx="5" ry="1.6" fill="none" stroke="#F6F6F6" />
-                        <ellipse class="sc-rip r2" cx="98" cy="6" rx="5" ry="1.6" fill="none" stroke="#F6F6F6" />
                     </g>
-                </svg><svg class="hfish" viewBox="-6 -50 60 70">
-                    <g class="sc-fish">
-                        <path d="M0 0C8-9 22-9 30 0C22 9 8 9 0 0ZM30 0L40-7L38 0L40 7Z" fill="#F6F6F6" />
+                    <g class="hc-ffs">
+                        <circle class="hc-ff" cx="946" cy="590" r="2.1" fill="#f3d9a4"
+                            style="animation-delay:4.4s;animation-duration:5.5s" />
+                        <circle class="hc-ff" cx="1348" cy="526" r="2.0" fill="#f3d9a4"
+                            style="animation-delay:2.5s;animation-duration:5.9s" />
+                        <circle class="hc-ff" cx="582" cy="633" r="2.3" fill="#f3d9a4"
+                            style="animation-delay:5.3s;animation-duration:5.8s" />
+                        <circle class="hc-ff" cx="837" cy="638" r="2.8" fill="#f3d9a4"
+                            style="animation-delay:0.6s;animation-duration:9.0s" />
+                        <circle class="hc-ff" cx="466" cy="556" r="2.2" fill="#f3d9a4"
+                            style="animation-delay:4.6s;animation-duration:6.3s" />
+                        <circle class="hc-ff" cx="636" cy="527" r="1.9" fill="#f3d9a4"
+                            style="animation-delay:0.5s;animation-duration:7.3s" />
+                        <circle class="hc-ff" cx="527" cy="337" r="2.8" fill="#f3d9a4"
+                            style="animation-delay:2.2s;animation-duration:6.8s" />
+                        <circle class="hc-ff" cx="1232" cy="577" r="3.1" fill="#f3d9a4"
+                            style="animation-delay:0.8s;animation-duration:6.5s" />
+                        <circle class="hc-ff" cx="1314" cy="408" r="2.3" fill="#f3d9a4"
+                            style="animation-delay:1.4s;animation-duration:7.4s" />
+                        <circle class="hc-ff" cx="1515" cy="427" r="2.1" fill="#f3d9a4"
+                            style="animation-delay:3.8s;animation-duration:7.2s" />
+                        <circle class="hc-ff" cx="1436" cy="528" r="3.2" fill="#f3d9a4"
+                            style="animation-delay:3.6s;animation-duration:6.7s" />
+                        <circle class="hc-ff" cx="242" cy="385" r="1.9" fill="#f3d9a4"
+                            style="animation-delay:5.8s;animation-duration:6.0s" />
+                        <circle class="hc-ff" cx="1472" cy="530" r="2.2" fill="#f3d9a4"
+                            style="animation-delay:4.9s;animation-duration:7.4s" />
+                        <circle class="hc-ff" cx="630" cy="596" r="2.1" fill="#f3d9a4"
+                            style="animation-delay:4.3s;animation-duration:5.3s" />
+                        <circle class="hc-ff" cx="497" cy="575" r="2.7" fill="#f3d9a4"
+                            style="animation-delay:5.1s;animation-duration:7.5s" />
+                        <circle class="hc-ff" cx="603" cy="438" r="3.3" fill="#f3d9a4"
+                            style="animation-delay:1.2s;animation-duration:5.1s" />
+                        <circle class="hc-ff" cx="581" cy="540" r="2.5" fill="#f3d9a4"
+                            style="animation-delay:0.4s;animation-duration:5.7s" />
+                        <circle class="hc-ff" cx="785" cy="601" r="2.7" fill="#f3d9a4"
+                            style="animation-delay:0.8s;animation-duration:6.4s" />
                     </g>
-                </svg><span class="hst" style="left:8%;top:18%;--s:18px;--col:#D9C5AE;--d:7s"></span><span class="hst"
-                    style="left:30%;top:62%;--s:12px;--col:#F6F6F6;--d:5s"></span><span class="hst"
-                    style="left:55%;top:12%;--s:22px;--col:#D9C5AE;--d:9s"></span><span class="hst"
-                    style="left:78%;top:26%;--s:14px;--col:#c9bf5a;--d:6s"></span><span class="hst"
-                    style="left:90%;top:70%;--s:18px;--col:#F6F6F6;--d:8s"></span><span class="hst"
-                    style="left:18%;top:82%;--s:10px;--col:#D9C5AE;--d:6s"></span>
-            </div>
-            <div class="hl"
-                style="--tex:url(https://images.unsplash.com/photo-1593069567131-53a0614dde1d?auto=format&fit=crop&w=1200&q=70)">
-                <div class="hl-in">
+                </svg></div>
+            <div class="w hero-in">
+                <div class="hero-copy">
                     <h1 id="t1"><span class="sk" style="--d:.1s"><span>Conectamos histórias,</span></span><span
                             class="sk" style="--d:.25s"><span><em>territórios</em> e negócios</span></span><span
                             class="sk" style="--d:.4s"><span>a novas oportunidades.</span></span></h1>
@@ -168,30 +477,12 @@
                             <svg>
                                 <use href="#arrow" />
                             </svg></a><a class="btn s" href="#contato" data-wa>Fale com a Mairi</a></div>
-
                 </div>
             </div>
-            <div class="hr">
-                <div class="hbig" aria-hidden="true"></div>
-                <img class="hbird" src="img/arara.png" alt="" width="1200" height="1155"
-                    onerror="this.style.display='none'">
-            </div>
-            <div class="hrail">
-                <div class="soc"><a data-social="instagram" href="#" target="_blank" rel="noopener"
-                        aria-label="Instagram"><svg>
-                            <use href="#ig" />
-                        </svg></a><a data-social="facebook" href="#" target="_blank" rel="noopener"
-                        aria-label="Facebook"><svg>
-                            <use href="#fb" />
-                        </svg></a><a data-social="linkedin" href="#" target="_blank" rel="noopener"
-                        aria-label="LinkedIn"><svg>
-                            <use href="#li" />
-                        </svg></a><a data-wa href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg>
-                            <use href="#wa" />
-                        </svg></a></div><a class="hscroll" href="#desafios">Role</a>
-            </div>
+            <svg class="hwave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+                <path fill="#fff" d="M0 50C160 10 320 90 480 50S800 10 960 50 1280 90 1440 50V90H0Z" />
+            </svg>
         </section>
-
         <!-- 03 LEAD -->
         <section id="desafios" aria-labelledby="t3">
             <div class="w">
@@ -213,37 +504,7 @@
         </section>
 
         <!-- 05 PITCH -->
-        <section id="solucao" aria-labelledby="t5"><svg class="deco deco-palm" viewBox="-70 -190 150 200"
-                aria-hidden="true">
-                <g transform="translate(0 0) scale(1)">
-                    <g class="sc-palm" style="animation-delay:0s">
-                        <path d="M0 0Q-6 -60 4 -120" stroke="#985327" stroke-width="5" fill="none"
-                            stroke-linecap="round" />
-                        <path d="M4 -120Q-24.2 -136.3 -54.3 -123.2" stroke="#8B8000" stroke-width="3.2" fill="none"
-                            stroke-linecap="round" />
-                        <path d="M4 -120Q-17.2 -147.2 -39.8 -145.8" stroke="#8B8000" stroke-width="3.2" fill="none"
-                            stroke-linecap="round" />
-                        <path d="M4 -120Q-6.3 -154.2 -17.2 -160.3" stroke="#8B8000" stroke-width="3.2" fill="none"
-                            stroke-linecap="round" />
-                        <path d="M4 -120Q6.6 -155.9 9.4 -163.8" stroke="#8B8000" stroke-width="3.2" fill="none"
-                            stroke-linecap="round" />
-                        <path d="M4 -120Q19.0 -152.0 35.0 -155.7" stroke="#8B8000" stroke-width="3.2" fill="none"
-                            stroke-linecap="round" />
-                        <path d="M4 -120Q28.6 -143.2 54.8 -137.6" stroke="#8B8000" stroke-width="3.2" fill="none"
-                            stroke-linecap="round" />
-                        <path d="M4 -120Q33.0 -133.8 63.9 -118.0" stroke="#8B8000" stroke-width="3.2" fill="none"
-                            stroke-linecap="round" />
-                        <circle cx="-2" cy="-112" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
-                        <circle cx="4" cy="-109" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
-                        <circle cx="10" cy="-112" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
-                        <circle cx="1" cy="-104" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
-                        <circle cx="7" cy="-104" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
-                        <circle cx="4" cy="-99" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
-                        <circle cx="-4" cy="-103" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
-                        <circle cx="12" cy="-103" r="3.4" fill="#3b2058" stroke="#8a4fc0" stroke-width=".7" />
-                    </g>
-                </g>
-            </svg>
+        <section id="solucao" aria-labelledby="t5">
             <div class="w">
                 <h2 id="t5" class="rv" style="max-width:15ch">Transformamos potencialidades em estratégias de mercado.
                 </h2>
@@ -505,197 +766,13 @@
         <!-- 04 HISTÓRIA -->
         <section id="historia" aria-labelledby="t4">
             <div class="w hs">
-                <div class="photo rv"><svg class="scene" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice"
-                        role="img"
-                        aria-label="Ilustração de um pescador em uma canoa ao entardecer, com palmeiras de açaí na margem do rio">
-                        <defs>
-                            <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
-                                <stop offset="0" stop-color="#13287E" />
-                                <stop offset=".38" stop-color="#4a2a6e" />
-                                <stop offset=".62" stop-color="#861300" />
-                                <stop offset=".8" stop-color="#d48a58" />
-                            </linearGradient>
-                            <linearGradient id="waterG" x1="0" y1="0" x2="0" y2="1">
-                                <stop offset="0" stop-color="#d48a58" />
-                                <stop offset=".25" stop-color="#7a3a3a" />
-                                <stop offset=".55" stop-color="#13287E" />
-                                <stop offset="1" stop-color="#2A1D1A" />
-                            </linearGradient>
-                            <radialGradient id="sunG">
-                                <stop offset="0" stop-color="#F6F6F6" />
-                                <stop offset=".5" stop-color="#f3d9a4" />
-                                <stop offset="1" stop-color="#d48a58" stop-opacity="0" />
-                            </radialGradient>
-                            <clipPath id="riverC">
-                                <rect x="0" y="330" width="400" height="190" />
-                            </clipPath>
-                        </defs>
-                        <rect width="400" height="520" fill="url(#skyG)" />
-                        <g class="sc-stars">
-                            <circle cx="60" cy="50" r="1.6" fill="#F6F6F6" style="animation-delay:0s" />
-                            <circle cx="140" cy="95" r="1.2" fill="#F6F6F6" style="animation-delay:1.2s" />
-                            <circle cx="330" cy="60" r="1.5" fill="#F6F6F6" style="animation-delay:0.6s" />
-                            <circle cx="210" cy="30" r="1.1" fill="#F6F6F6" style="animation-delay:2s" />
+                <div class="photo rv"><svg viewBox="0 0 300 400" preserveAspectRatio="none">
+                        <g fill="none" stroke="#fff" stroke-opacity=".35">
+                            <path d="M-10 300C60 260 110 340 170 300S260 260 310 300" />
+                            <path d="M-10 330C60 290 110 370 170 330S260 290 310 330" />
+                            <path d="M-10 360C60 320 110 400 170 360S260 320 310 360" />
                         </g>
-                        <circle class="sc-sun" cx="270" cy="320" r="92" fill="url(#sunG)" />
-                        <circle cx="270" cy="324" r="30" fill="#F6F6F6" opacity=".95" />
-                        <g transform="translate(0 110)">
-                            <g class="sc-bird" style="animation-duration:26s;animation-delay:0s">
-                                <path d="M0 0q6-7 12 0q6-7 12 0" stroke="#1a1210" stroke-width="1.8" fill="none"
-                                    stroke-linecap="round" />
-                            </g>
-                        </g>
-                        <g transform="translate(0 138)">
-                            <g class="sc-bird" style="animation-duration:32s;animation-delay:-9s">
-                                <path d="M0 0q6-7 12 0q6-7 12 0" stroke="#1a1210" stroke-width="1.8" fill="none"
-                                    stroke-linecap="round" />
-                            </g>
-                        </g>
-                        <g transform="translate(0 92)">
-                            <g class="sc-bird" style="animation-duration:38s;animation-delay:-18s">
-                                <path d="M0 0q6-7 12 0q6-7 12 0" stroke="#1a1210" stroke-width="1.8" fill="none"
-                                    stroke-linecap="round" />
-                            </g>
-                        </g>
-                        <path d="M0 345Q40 322 80 338T160 335T240 341T320 331T400 343L400 360L0 360Z" fill="#1a1210" />
-                        <g transform="translate(48 352) scale(1.0)">
-                            <g class="sc-palm" style="animation-delay:0s">
-                                <path d="M0 0Q-6 -60 4 -120" stroke="#1a1210" stroke-width="5" fill="none"
-                                    stroke-linecap="round" />
-                                <path d="M4 -120Q-24.2 -136.3 -54.3 -123.2" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q-17.2 -147.2 -39.8 -145.8" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q-6.3 -154.2 -17.2 -160.3" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q6.6 -155.9 9.4 -163.8" stroke="#1a1210" stroke-width="3.2" fill="none"
-                                    stroke-linecap="round" />
-                                <path d="M4 -120Q19.0 -152.0 35.0 -155.7" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q28.6 -143.2 54.8 -137.6" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q33.0 -133.8 63.9 -118.0" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <circle cx="-2" cy="-112" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="4" cy="-109" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="10" cy="-112" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="1" cy="-104" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="7" cy="-104" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="4" cy="-99" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="-4" cy="-103" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="12" cy="-103" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                            </g>
-                        </g>
-                        <g transform="translate(96 356) scale(0.72)">
-                            <g class="sc-palm" style="animation-delay:-2s">
-                                <path d="M0 0Q-6 -60 4 -120" stroke="#1a1210" stroke-width="5" fill="none"
-                                    stroke-linecap="round" />
-                                <path d="M4 -120Q-24.2 -136.3 -54.3 -123.2" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q-17.2 -147.2 -39.8 -145.8" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q-6.3 -154.2 -17.2 -160.3" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q6.6 -155.9 9.4 -163.8" stroke="#1a1210" stroke-width="3.2" fill="none"
-                                    stroke-linecap="round" />
-                                <path d="M4 -120Q19.0 -152.0 35.0 -155.7" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q28.6 -143.2 54.8 -137.6" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q33.0 -133.8 63.9 -118.0" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <circle cx="-2" cy="-112" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="4" cy="-109" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="10" cy="-112" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="1" cy="-104" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="7" cy="-104" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="4" cy="-99" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="-4" cy="-103" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="12" cy="-103" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                            </g>
-                        </g>
-                        <g transform="translate(352 350) scale(0.6)">
-                            <g class="sc-palm" style="animation-delay:-4s">
-                                <path d="M0 0Q-6 -60 4 -120" stroke="#1a1210" stroke-width="5" fill="none"
-                                    stroke-linecap="round" />
-                                <path d="M4 -120Q-24.2 -136.3 -54.3 -123.2" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q-17.2 -147.2 -39.8 -145.8" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q-6.3 -154.2 -17.2 -160.3" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q6.6 -155.9 9.4 -163.8" stroke="#1a1210" stroke-width="3.2" fill="none"
-                                    stroke-linecap="round" />
-                                <path d="M4 -120Q19.0 -152.0 35.0 -155.7" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q28.6 -143.2 54.8 -137.6" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <path d="M4 -120Q33.0 -133.8 63.9 -118.0" stroke="#1a1210" stroke-width="3.2"
-                                    fill="none" stroke-linecap="round" />
-                                <circle cx="-2" cy="-112" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="4" cy="-109" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="10" cy="-112" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="1" cy="-104" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="7" cy="-104" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="4" cy="-99" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="-4" cy="-103" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                                <circle cx="12" cy="-103" r="3.4" fill="#2A1D1A" stroke="#8a4fc0" stroke-width=".7" />
-                            </g>
-                        </g>
-                        <rect y="330" width="400" height="190" fill="url(#waterG)" />
-                        <g clip-path="url(#riverC)">
-                            <g class="sc-shim" stroke="#F6F6F6" stroke-width="2" opacity=".6">
-                                <path d="M250 345h40M255 358h30M258 372h24M262 388h16M265 404h10" />
-                            </g>
-                            <g class="sc-waves">
-                                <path
-                                    d="M-80 420 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"
-                                    stroke="#F6F6F6" stroke-opacity="0.25" fill="none" stroke-width="1.4" />
-                                <path
-                                    d="M-80 444 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"
-                                    stroke="#F6F6F6" stroke-opacity="0.2" fill="none" stroke-width="1.4" />
-                                <path
-                                    d="M-80 470 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"
-                                    stroke="#F6F6F6" stroke-opacity="0.16" fill="none" stroke-width="1.4" />
-                                <path
-                                    d="M-80 496 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"
-                                    stroke="#F6F6F6" stroke-opacity="0.12" fill="none" stroke-width="1.4" />
-                            </g>
-                        </g>
-                        <g transform="translate(305 376)">
-                            <g class="sc-fish">
-                                <path d="M0 0C8-9 22-9 30 0C22 9 8 9 0 0ZM30 0L40-7L38 0L40 7Z" fill="#F6F6F6" />
-                            </g>
-                        </g>
-                        <g transform="translate(150 376)">
-                            <g class="sc-canoe">
-                                <path d="M-74 -6Q-72 16 -32 20L34 20Q74 16 78 -6Q2 8 -74 -6Z" fill="#1a1210" />
-                                <path d="M-74 -6Q2 8 78 -6" stroke="#985327" stroke-width="2.5" fill="none" />
-                                <g class="sc-fisher">
-                                    <path d="M-20 -4L-15 -30Q-8 -40 0 -30L6 -4Z" fill="#1a1210" />
-                                    <circle cx="-8" cy="-40" r="7.5" fill="#1a1210" />
-                                    <path d="M-22 -45Q-8 -50 6 -45Q-8 -41 -22 -45Z" fill="#1a1210" />
-                                    <path d="M-17 -45Q-8 -64 1 -45Z" fill="#1a1210" />
-                                    <path d="M-2 -28L12 -18L14 -4" stroke="#1a1210" stroke-width="4" fill="none"
-                                        stroke-linecap="round" />
-                                </g>
-                                <g transform="translate(10 -22)">
-                                    <g class="sc-rod">
-                                        <path d="M0 0L86 -60" stroke="#1a1210" stroke-width="2.5"
-                                            stroke-linecap="round" />
-                                        <path d="M86 -60Q91 -18 88 26" stroke="#F6F6F6" stroke-width="1" fill="none"
-                                            opacity=".85" />
-                                        <g class="sc-bobber">
-                                            <circle cx="88" cy="26" r="4" fill="#F6F6F6" />
-                                            <path d="M84 25a4 4 0 018 0z" fill="#861300" />
-                                        </g>
-                                    </g>
-                                </g>
-                                <ellipse class="sc-rip" cx="98" cy="6" rx="5" ry="1.6" fill="none" stroke="#F6F6F6" />
-                                <ellipse class="sc-rip r2" cx="98" cy="6" rx="5" ry="1.6" fill="none"
-                                    stroke="#F6F6F6" />
-                            </g>
-                        </g>
+                        <use href="#spica" x="125" y="90" width="50" height="50" style="color:#fff" />
                     </svg></div>
                 <div>
                     <h2 id="t4" class="rv">Uma história que nasce das raízes de Belém.</h2>
@@ -878,6 +955,12 @@
             <circle cx="12" cy="4.5" r="1.8" />
             <path d="M5 8.5l7 1.5 7-1.5M12 10v4m-3.500 7l3.500-7 3.500 7" />
         </svg></button>
+    <button type="button" class="lib-btn" id="libBtn" aria-label="Traduzir o site para Libras"><svg viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+            aria-hidden="true">
+            <path
+                d="M8 13V5.5a1.5 1.5 0 013 0V11m0-5.500a1.5 1.5 0 013 0V11m0-4.500a1.5 1.5 0 013 0V14a6 6 0 01-6 6h-1a6 6 0 01-5-2.700l-2-3.300a1.500 1.500 0 012.400-1.800L8 14" />
+        </svg><span>Libras</span></button>
     <div class="ac-panel" id="acPanel" role="dialog" aria-label="Menu de acessibilidade" hidden>
         <div class="ac-h"><b>Acessibilidade</b><button type="button" class="ac-x" id="acX"
                 aria-label="Fechar">×</button></div>
@@ -895,10 +978,11 @@
             <button type="button" class="ac-opt" data-ac="cursor" aria-pressed="false">Cursor grande</button>
             <button type="button" class="ac-opt" data-ac="focus" aria-pressed="false">Destacar foco</button>
             <button type="button" class="ac-opt" id="acTts" aria-pressed="false">Ouvir a página</button>
+            <button type="button" class="ac-opt wide" id="acLibras">Traduzir para Libras (VLibras)</button>
         </div>
         <button type="button" class="ac-reset" id="acReset">Restaurar padrão</button>
-        <p class="ac-note" id="acSt" role="status" aria-live="polite">Tradutor de Libras: use o botão azul VLibras na
-            lateral da tela.</p>
+        <p class="ac-note" id="acSt" role="status" aria-live="polite">Libras: toque em “Libras” para abrir o tradutor.
+            Ele só é carregado quando você pedir.</p>
     </div>
     <div vw class="enabled">
         <div vw-access-button class="active"></div>
@@ -906,8 +990,6 @@
             <div class="vw-plugin-top-wrapper"></div>
         </div>
     </div>
-    <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
-    <script>window.addEventListener("load", function () { try { new window.VLibras.Widget("https://vlibras.gov.br/app") } catch (e) { } })</script>
     <script src="js/main.js" defer></script>
 </body>
 
