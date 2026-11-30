@@ -7511,3 +7511,42 @@ html.a11y-hc .lib-btn * {
         left: .9rem
     }
 }
+
+/* pescador em destaque: maior, com brilho ao redor e afastado dos botões */
+.hs-canoe {
+    filter: drop-shadow(0 0 14px #f3d9a4aa)
+}
+
+.hs-glow {
+    animation: hsGlow 5s ease-in-out infinite alternate
+}
+
+@keyframes hsGlow {
+    to {
+        opacity: .8
+    }
+}
+
+@media(max-width:760px) {
+    #hero {
+        min-height: max(100svh, 900px)
+    }
+
+    .hs-canoe {
+        transform: translate(960px, 712px) scale(2.2)
+    }
+}
+
+@media(max-width:760px) {
+    #hero {
+        min-height: max(100svh, 940px)
+    }
+
+    .hs-canoe {
+        transform: translate(975px, 742px) scale(2.2)
+    }
+
+    .hs-glow {
+        transform: translateY(28px)
+    }
+}
