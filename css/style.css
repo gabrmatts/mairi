@@ -7599,3 +7599,296 @@ html.a11y-hc .lib-btn * {
         max-width: none
     }
 }
+
+/* ===== quiz: sem o quadrado de foco ao redor do título ===== */
+.qh:focus,
+.qh:focus-visible,
+#qt:focus,
+#qt:focus-visible {
+    outline: none !important;
+    box-shadow: none
+}
+
+html.a11y-focus .qh:focus,
+html.a11y-focus #qt:focus {
+    outline: none !important
+}
+
+/* ===== História: novo desenho visual ===== */
+#historia::after {
+    content: "";
+    position: absolute;
+    right: -70px;
+    top: 70px;
+    width: 280px;
+    height: 280px;
+    z-index: 0;
+    pointer-events: none;
+    background: #98532712;
+    clip-path: polygon(50% 0, 59% 34%, 92% 25%, 67% 50%, 92% 75%, 59% 66%, 50% 100%, 41% 66%, 8% 75%, 33% 50%, 8% 25%, 41% 34%);
+    animation: spin 70s linear infinite
+}
+
+.hs {
+    align-items: start;
+    gap: clamp(3rem, 7vw, 6rem)
+}
+
+.photo-wrap {
+    position: relative;
+    padding: 0 0 1.6rem 0
+}
+
+.photo-wrap::before {
+    content: "";
+    position: absolute;
+    inset: 18px -18px -2px 18px;
+    z-index: 0;
+    border: 2px solid #98532755;
+    border-radius: 28px 28px 140px 28px
+}
+
+.photo-wrap .photo {
+    position: relative;
+    z-index: 1;
+    overflow: hidden
+}
+
+.photo img {
+    transform: scale(1.12);
+    transition: transform 1.8s cubic-bezier(.2, .7, .2, 1)
+}
+
+.photo-wrap.in .photo img {
+    transform: none
+}
+
+.photo-card {
+    position: absolute;
+    right: -1.2rem;
+    bottom: 0;
+    z-index: 2;
+    max-width: 250px;
+    display: grid;
+    gap: .25rem;
+    padding: 1.1rem 1.25rem;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 24px 50px #2A1D1A2b;
+    animation: cardFloat 6s ease-in-out infinite alternate
+}
+
+@keyframes cardFloat {
+    to {
+        transform: translateY(-8px)
+    }
+}
+
+.photo-card svg {
+    width: 22px;
+    height: 22px;
+    color: var(--br);
+    margin-bottom: .2rem
+}
+
+.photo-card b {
+    font: 600 .98rem/1.3 var(--b);
+    letter-spacing: -.01em;
+    color: #111
+}
+
+.photo-card small {
+    font-size: .75rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #6b5a52
+}
+
+.hs h2 {
+    margin-bottom: 1.2rem
+}
+
+.hs>div>p {
+    font-size: 1.12rem;
+    line-height: 1.75;
+    max-width: 52ch;
+    color: #2b2320
+}
+
+.tl {
+    counter-reset: tl;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 2rem
+}
+
+.tl li {
+    counter-increment: tl;
+    position: relative;
+    border: 0 !important;
+    padding: 1.3rem 1.2rem 1.4rem !important;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: inset 0 3px 0 var(--ac, var(--br)), 0 1px 0 #0000000d;
+    font-size: .95rem;
+    line-height: 1.55;
+    transition: transform .35s, box-shadow .35s
+}
+
+.tl li:hover {
+    transform: translateY(-4px);
+    box-shadow: inset 0 3px 0 var(--ac, var(--br)), 0 18px 36px #2A1D1A18
+}
+
+.tl li:nth-child(4n+1) {
+    --ac: var(--br)
+}
+
+.tl li:nth-child(4n+2) {
+    --ac: var(--az)
+}
+
+.tl li:nth-child(4n+3) {
+    --ac: var(--mm)
+}
+
+.tl li:nth-child(4n) {
+    --ac: var(--vt)
+}
+
+.tl li::before {
+    content: counter(tl, decimal-leading-zero);
+    position: static !important;
+    display: block;
+    width: auto !important;
+    height: auto !important;
+    border-radius: 0 !important;
+    background: none !important;
+    font: 400 1.9rem/1 var(--h);
+    letter-spacing: .04em;
+    color: var(--ac, var(--br));
+    margin-bottom: .45rem
+}
+
+.tl li b {
+    display: block;
+    font: 600 1.02rem var(--b);
+    margin-bottom: .25rem
+}
+
+@media(min-width:961px) {
+    .photo-wrap {
+        position: sticky;
+        top: 110px
+    }
+}
+
+@media(max-width:760px) {
+    .tl {
+        grid-template-columns: 1fr
+    }
+
+    .photo-card {
+        right: .6rem;
+        bottom: -.4rem;
+        max-width: 215px;
+        padding: .9rem 1rem
+    }
+
+    .photo-wrap::before {
+        inset: 14px -10px -2px 10px
+    }
+}
+
+/* FAQ: a resposta abre quando a pergunta recebe a classe .open */
+.q.open .a {
+    grid-template-rows: 1fr
+}
+
+.q .a p {
+    padding-bottom: 1.5rem
+}
+
+.q button {
+    cursor: pointer
+}
+
+/* História: fundo em camadas (brilhos, ondas de rio e foto suave com zoom lento) */
+#historia {
+    background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='120'%3E%3Cpath d='M0 60q75-40 150 0t150 0 150 0 150 0' fill='none' stroke='%23985327' stroke-opacity='.13' stroke-width='1.5'/%3E%3Cpath d='M0 90q75-40 150 0t150 0 150 0 150 0' fill='none' stroke='%2313287E' stroke-opacity='.09' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x bottom/600px 120px,
+        radial-gradient(60% 50% at 6% 0%, #98532726, transparent 70%),
+        radial-gradient(50% 55% at 100% 100%, #13287E18, transparent 70%),
+        radial-gradient(40% 40% at 90% 10%, #8B800018, transparent 70%),
+        linear-gradient(180deg, #F6F6F6 0%, #F4ECE2 100%) !important
+}
+
+#historia::before {
+    inset: -6%;
+    opacity: .26;
+    mix-blend-mode: multiply;
+    animation: histZoom 40s ease-in-out infinite alternate
+}
+
+@keyframes histZoom {
+    to {
+        transform: scale(1.08)
+    }
+}
+
+/* ===== quiz: animação ao pular ===== */
+.qz-skip {
+    transition: background .3s, border-color .3s, transform .25s
+}
+
+.qz-skip:active {
+    transform: scale(.94)
+}
+
+.qz-skip.pressed {
+    animation: skipPress .55s ease-out
+}
+
+@keyframes skipPress {
+    0% {
+        box-shadow: 0 0 0 0 #D9C5AE99
+    }
+
+    100% {
+        box-shadow: 0 0 0 26px #D9C5AE00
+    }
+}
+
+.qz.skip {
+    pointer-events: none;
+    animation: qzIris .95s cubic-bezier(.7, 0, .2, 1) .12s forwards
+}
+
+@keyframes qzIris {
+    from {
+        clip-path: circle(150vmax at var(--sx, 90%) var(--sy, 5%))
+    }
+
+    to {
+        clip-path: circle(0 at var(--sx, 90%) var(--sy, 5%))
+    }
+}
+
+.qz.skip .qz-body {
+    animation: qzBodyOut .5s cubic-bezier(.4, 0, .2, 1) forwards
+}
+
+@keyframes qzBodyOut {
+    to {
+        opacity: 0;
+        transform: scale(.93) translateY(14px);
+        filter: blur(6px)
+    }
+}
+
+.qz.skip::before,
+.qz.skip::after {
+    transition: opacity .4s;
+    opacity: 0
+}

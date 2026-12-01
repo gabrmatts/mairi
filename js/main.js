@@ -3,7 +3,7 @@
     const FORM_ENDPOINT = ""; // Opcional: URL de um serviço de formulários (ex.: Formspree). Vazio envia pelo WhatsApp.
     const SIMULATE_SEND = true; // true: simula o envio (demonstração). false: usa FORM_ENDPOINT ou WhatsApp.
     // Redes sociais: substitua pelos perfis oficiais da Mairi
-    const SOCIAL = { instagram: "https://www.instagram.com/", facebook: "https://www.facebook.com/", linkedin: "https://www.linkedin.com/" };
+    const SOCIAL = { instagram: "https://www.instagram.com/mairi.consultoria/", facebook: "", linkedin: "" }; // redes sem link ficam ocultas
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
     const ic = p => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
@@ -19,7 +19,7 @@
     ["A Mairi atende empreendimentos de outras regiões além de Belém?", "A Mairi atua com foco nos empreendimentos dos Povos Tradicionais das Amazônias. Fale conosco para conversarmos sobre a realidade do seu território."],
     ["Como posso solicitar uma consultoria?", "Basta chamar a Mairi pelo WhatsApp. Vamos ouvir você, entender seu empreendimento e indicar os próximos passos."]];
     $("#faqs").innerHTML = faq.map((f, i) => `<div class="q rv"><h3 style="font:inherit"><button aria-expanded="false" aria-controls="a${i}" id="b${i}">${f[0]}<span class="pm"></span></button></h3><div class="a" id="a${i}" role="region" aria-labelledby="b${i}"><div><p>${f[1]}</p></div></div></div>`).join("");
-    $$(".q button").forEach(b => b.onclick = () => { const o = b.getAttribute("aria-expanded") === "true"; $$(".q button").forEach(x => x.setAttribute("aria-expanded", "false")); b.setAttribute("aria-expanded", String(!o)) });
+    $$(".q button").forEach(b => b.onclick = () => { const o = b.getAttribute("aria-expanded") === "true"; $$(".q").forEach(q => { q.classList.remove("open"); q.querySelector("button").setAttribute("aria-expanded", "false") }); if (!o) { b.closest(".q").classList.add("open"); b.setAttribute("aria-expanded", "true") } });
     // WhatsApp
     $$("[data-wa]").forEach(a => { const s = a.dataset.wa; const t = encodeURIComponent("Olá! Gostaria de conversar com a Mairi" + (s ? ` sobre: ${s}.` : ".")); a.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${t}`; a.target = "_blank"; a.rel = "noopener" });
     $("#yr").textContent = new Date().getFullYear();
@@ -100,12 +100,22 @@
         const h = $("#qt"); h.tabIndex = -1; h.focus({ preventScroll: true }); qz.scrollTo(0, 0);
     }
     function finish(use) {
-        const bu = $("#burst"); bu.classList.add("go"); setTimeout(() => bu.classList.remove("go"), 2300);
         const p = use ? result() : [];
         p.forEach(i => { const c = $$("#dg .card")[i]; if (c) c.classList.add("hit") });
         if (p.length) $("#f6").value = "Respondi o quiz do site. Meus principais desafios: " + p.slice(0, 3).map(i => desafios[i][0].toLowerCase()).join("; ") + ".";
-        qz.classList.add("out");
-        setTimeout(() => { root.classList.remove("qz-lock"); inertEls.forEach(e => e.inert = false); scrollTo(0, 0); startRv() }, reduce ? 0 : 650);
+        const unlock = () => { root.classList.remove("qz-lock"); inertEls.forEach(e => e.inert = false); scrollTo(0, 0) };
+        if (use) {
+            const bu = $("#burst"); bu.classList.add("go"); setTimeout(() => bu.classList.remove("go"), 2300);
+            qz.classList.add("out");
+            setTimeout(() => { unlock(); startRv() }, reduce ? 0 : 650);
+        } else {
+            // pular: o quiz se fecha em círculo em direção ao botão, revelando o site por baixo
+            const sk = $("#qskip"), r = sk.getBoundingClientRect();
+            qz.style.setProperty("--sx", (r.left + r.width / 2) + "px"); qz.style.setProperty("--sy", (r.top + r.height / 2) + "px");
+            sk.classList.add("pressed"); qz.classList.add("skip");
+            setTimeout(startRv, reduce ? 0 : 380);
+            setTimeout(unlock, reduce ? 0 : 950);
+        }
     }
     box.addEventListener("click", e => {
         const b = e.target.closest("button"); if (!b || busy) return;
@@ -122,7 +132,7 @@
     const fw = $("#fw");
     new IntersectionObserver(es => es.forEach(e => fw.classList.toggle("off", e.isIntersecting)), { threshold: .15 }).observe($("#contato"));
 
-    $$("[data-social]").forEach(a => { a.href = SOCIAL[a.dataset.social] || "#" });
+    $$("[data-social]").forEach(a => { const u = SOCIAL[a.dataset.social]; if (u) a.href = u; else a.remove() });
 
     // paralaxe suave da ave (mouse)
     if (bird && matchMedia("(pointer:fine)").matches && !reduce) {
